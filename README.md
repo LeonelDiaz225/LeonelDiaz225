@@ -1,68 +1,46 @@
 # 👋 ¡Hola! Soy Leonel Diaz
 
-🎯 **Desarrollador Fullstack Junior** | **QA Tester**  
+🛡️ **Infraestructura IT · Soporte Nivel 3 · DBA (SQL Server)** | 💻 **Fullstack & QA**  
 📍 Santa Fe, Argentina  
-🧪 Enfocado en construir software funcional, escalable y de calidad.
+⚙️ Enfocado en alta disponibilidad, administración de servidores, bases de datos y resolución de incidentes críticos.
 
 ---
 
-## 💻 Sobre mí
+## 🧑‍💻 Sobre mí
 
-Soy un desarrollador Fullstack y QA Tester Junior con experiencia práctica en proyectos reales bajo metodologías ágiles. Me especializo en el desarrollo web con tecnologías como **JavaScript**, **React**, **Node.js**, **PHP** y **MySQL**, y también tengo formación y experiencia en **pruebas manuales y automatizadas** de software.
-
-Busco colaborar en equipos donde pueda seguir aprendiendo, aportando valor desde la planificación hasta la entrega final del producto.
+Profesional IT con experiencia práctica en **Soporte Nivel 3**, **administración de infraestructura**, **SQL Server (DBA)** y **desarrollo/integración de software**. Trabajo en entornos productivos manteniendo servidores, APIs y sistemas ERP, combinando diagnóstico de red con desarrollo web (**React**, **Node.js**, **Express**, **PHP**, **Java**) y **QA**.
 
 ---
 
-## 🛠️ Tecnologías y herramientas
+## 🛠️ Stack y herramientas
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="40" height="40"/>
-
-  ### 🚀 Desarrollo Frontend
-- JavaScript
-- React
-- HTML
-
-### 🧩 Desarrollo Backend
-- Node.js
-- Express
-- PHP
-- Java
+### 🖥️ Infraestructura, Redes y Sistemas
+- Windows Server, Linux, WSL 2, VMware, Proxmox
+- Redes corporativas (OSI/TCP-IP), VPN/túneles, AWS, Cloudflare Tunnels
+- PowerShell, Git, GitHub, SVN (TortoiseSVN / VisualSVN)
 
 ### 🗄️ Bases de Datos
-- SQL Server
-- MySQL
-- PostgreSQL
+- **SQL Server** (mantenimiento, planes y optimización), MySQL, PostgreSQL, MongoDB
 
-### ✅ QA y Testing
-- Cypress
-- Postman
-- OWASP ZAP
-- JMeter
-- Azure DevOps
+### 🧩 Desarrollo Fullstack
+- **Frontend:** JavaScript, React, HTML5, CSS3, Tailwind CSS, Bootstrap
+- **Backend:** Node.js, Express, PHP, Java, Spring Boot
 
-</p>
+### ✅ QA, Observabilidad y Gestión
+- Jira, Confluence, Postman, Cypress, OWASP ZAP, JMeter, Azure DevOps, Scrum / Kanban
+
+---
+
+## 📌 En qué estoy enfocado ahora
+- Administración de entornos SQL Server, despliegues y soporte de sistemas ERP.
+- Automatización, scripting y hardening de estaciones/servidores.
+- Formación continua en redes (**Cisco CCNA**) y desarrollo de software.
 
 ---
 
 ## 📫 Contacto
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/leoneldiaz225/)
+- 🐙 [GitHub](https://github.com/LeonelDiaz225)
 - 📧 leodiaz225@outlook.com
 - ☎️ +54 9 342 519-9201
-
----
-
-¡Gracias por visitar mi perfil! 🚀
